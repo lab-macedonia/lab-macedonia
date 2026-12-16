@@ -4,7 +4,7 @@ Laboratorio de la **Universidad Metropolitana de Ciencias de la Educación (UMCE
 
 🌐 **Sitio web:** [lab-macedonia.github.io/sitio-web](https://lab-macedonia.github.io/sitio-web/)
 ✉️ **Contacto:** [lab.macedonia@umce.cl](mailto:lab.macedonia@umce.cl)
-📸 **Instagram:** [@labmacedonia](https://www.instagram.com/labmacedonia)
+📸 [Instagram](https://www.instagram.com/labmacedonia/) · ▶️ [YouTube](https://www.youtube.com/@laboratorio_MACEDONIA) · 𝕏 [@Lab_Macedonia](https://x.com/Lab_Macedonia) · 👍 [Facebook](https://www.facebook.com/labmacedoniaumce) · 🎧 [Podcast en Spotify](https://open.spotify.com/show/2ruBkHrix07FtjXyImRNB5)
 
 ## Recursos abiertos
 
