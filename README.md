@@ -2,9 +2,9 @@
 
 Laboratorio de la **Universidad Metropolitana de Ciencias de la Educación (UMCE)**, en Santiago de Chile, dedicado a la investigación en **química orgánica**, la **educación química** y la **formación inicial docente**.
 
-🌐 **Sitio web:** [lab-macedonia.github.io/sitio-web](https://lab-macedonia.github.io/sitio-web/)
-✉️ **Contacto:** [lab.macedonia@umce.cl](mailto:lab.macedonia@umce.cl)
-📸 [Instagram](https://www.instagram.com/labmacedonia/) · ▶️ [YouTube](https://www.youtube.com/@laboratorio_MACEDONIA) · 𝕏 [@Lab_Macedonia](https://x.com/Lab_Macedonia) · 👍 [Facebook](https://www.facebook.com/labmacedoniaumce) · 🎧 [Podcast en Spotify](https://open.spotify.com/show/2ruBkHrix07FtjXyImRNB5)
+- 🌐 **Sitio web:** [lab-macedonia.github.io/sitio-web](https://lab-macedonia.github.io/sitio-web/)
+- ✉️ **Contacto:** [lab.macedonia@umce.cl](mailto:lab.macedonia@umce.cl)
+- 📣 **Redes:** [Instagram](https://www.instagram.com/labmacedonia/) · [YouTube](https://www.youtube.com/@laboratorio_MACEDONIA) · [X](https://x.com/Lab_Macedonia) · [Facebook](https://www.facebook.com/labmacedoniaumce) · [Podcast en Spotify](https://open.spotify.com/show/2ruBkHrix07FtjXyImRNB5)
 
 ## Recursos abiertos
 
