@@ -1,16 +1,19 @@
-## Hi there 👋
+# Laboratorio MACEDONIA
 
-<!--
-**lab-macedonia/lab-macedonia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Laboratorio de la **Universidad Metropolitana de Ciencias de la Educación (UMCE)**, en Santiago de Chile, dedicado a la investigación en **química orgánica**, la **educación química** y la **formación inicial docente**.
 
-Here are some ideas to get you started:
+🌐 **Sitio web:** [lab-macedonia.github.io/sitio-web](https://lab-macedonia.github.io/sitio-web/)
+✉️ **Contacto:** [lab.macedonia@umce.cl](mailto:lab.macedonia@umce.cl)
+📸 **Instagram:** [@labmacedonia](https://www.instagram.com/labmacedonia)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Recursos abiertos
+
+| Proyecto | Qué es |
+|---|---|
+| [**simulaciones-quimica**](https://github.com/lab-macedonia/simulaciones-quimica) | Simulaciones interactivas 3D de química, biología y física, con guías vinculadas a los OA del currículo chileno |
+| [**quimica-ar**](https://github.com/lab-macedonia/quimica-ar) | Modelos 3D de ácidos carboxílicos en realidad aumentada (MACEDONIA × LabTec × UMCE) |
+| [**dibujador-moleculas**](https://github.com/lab-macedonia/dibujador-moleculas) | Dibujante molecular 2D con nombres IUPAC en español e inglés, masa molar y exportación a MOL, SMILES, PNG y SVG |
+| [**montajes-laboratorio**](https://github.com/lab-macedonia/montajes-laboratorio) | Editor de montajes de laboratorio con revisión automática, pictogramas SGA y animaciones |
+| [**sitio-web**](https://github.com/lab-macedonia/sitio-web) | Portal del laboratorio: investigación, publicaciones, formularios de visitas y charlas en colegios |
+
+Los materiales están pensados para docentes y estudiantes, y están en español.
